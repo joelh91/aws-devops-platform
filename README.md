@@ -1,4 +1,4 @@
-# AWS DevOps Lifecycle Project
+#  AWS DevOps Platform
 
 ## Project Overview
 
