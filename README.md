@@ -2,9 +2,7 @@
 
 ## Project Overview
 
-This project demonstrates an end-to-end DevOps CI/CD pipeline using AWS, Terraform, Docker, Kubernetes, and GitHub Actions.
-
-The pipeline automatically tests a Python Flask application, builds a Docker image, pushes it to Amazon ECR, and deploys it to an Amazon EKS Kubernetes cluster.
+An end-to-end AWS DevOps platform using Terraform, Docker, Kubernetes, and GitHub Actions. The project automates application testing, container builds, security scanning, and deployment to Amazon EKS, with Prometheus and Grafana monitoring configurations.
 
 ---
 
